@@ -51,4 +51,4 @@ python train.py
 
 ## Visualization
 We provide attention rollout visualization results.
-![Attention_rollout_1](https://github.com/ikwak2/CCTV_accident_detection/blob/dfecce75efd3148149cb0f1832958db653589fa5/main/assets/Attention_rollout_1.gif)
+![Attention_rollout_1](https://github.com/myeonju789/ORV_System/blob/76a6a1a0d4ce1c2bb12dd46982aaa546cf8eb37d/main/assets/Attention_rollout.png)
